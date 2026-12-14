@@ -83,6 +83,10 @@ section{padding:100px 0}
   linear-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px,
   linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/28px 28px,#e3ebed;overflow:hidden}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.projects .card:first-child>a{display:block;text-decoration:none}
+.projects .card:first-child .shot span{background:rgba(238,243,244,.92);padding:5px 9px;border-radius:2px}
+.projects .card:first-child .body a{color:var(--teal);text-decoration:none;font-weight:500}
+.projects .card:first-child .body a:hover{text-decoration:underline}
 .shot span{position:absolute;left:14px;bottom:12px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
 .card .body{padding:22px 24px 26px}
 .card h3{font-size:1.9rem;margin:4px 0 10px}
@@ -188,13 +192,21 @@ footer{padding:26px 0;font-size:.85rem;text-align:center;background:var(--ink);c
     <div class="sec-head"><h2><span class="en">Projects</span><span class="id">Proyek</span></h2>
       <p class="label"><span class="en">Selected work</span><span class="id">Karya pilihan</span></p></div>
     <div class="projects">
-      <!-- Ganti gambar: taruh file di folder images/ lalu sesuaikan nama file di src. -->
+      <!-- Project 1: cover image and project detail link -->
       <article class="card">
-        <div class="shot"><img src="images/project-1.jpg" alt="Project 1 render" onerror="this.remove()"><span>images/project-1.jpg</span></div>
-        <div class="body"><p class="label">[Semester / Course]</p><h3>[Project Title 1]</h3>
-          <p class="en">Problem: [what the brief asked]. Solution: [your design in 2 sentences].</p>
-          <p class="id">Masalah: [isi tugas]. Solusi: [desain Anda dalam 2 kalimat].</p>
-          <p class="tools">SketchUp · AutoCAD · Enscape</p></div>
+        <a href="https://drive.google.com/file/d/1pIkZNOYQHFNRMvh2tV_2TUIXVrYXzzvo/view?usp=sharing"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Open the Computer Graphics course project PDF in a new tab">
+          <div class="shot"><img src="images/project-1.jpg" alt="Visualisasi rumah modern minimalis dua lantai dengan area carport dan taman"><span>View project ↗</span></div>
+        </a>
+        <div class="body">
+          <p class="label">SEMESTER 3 · COMPUTER GRAPHICS</p>
+          <h3>Tugas Mata Kuliah Komputer Grafis</h3>
+          <p class="en">A two-storey modern residential design presented through architectural 3D visualization, highlighting the building’s façade, carport, and landscaped setting.</p>
+          <p class="id">Perancangan hunian modern dua lantai yang disajikan melalui visualisasi arsitektur 3D, dengan penekanan pada tampilan fasad, area carport, dan penataan lanskap.</p>
+          <p class="tools">AutoCAD · SketchUp · D5 Render</p>
+          <p style="margin-top:12px"><a href="https://drive.google.com/file/d/1pIkZNOYQHFNRMvh2tV_2TUIXVrYXzzvo/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="en">View project PDF ↗</span><span class="id">Lihat PDF proyek ↗</span></a></p>
+        </div>
       </article>
       <article class="card">
         <div class="shot"><img src="images/project-2.jpg" alt="Project 2 model" onerror="this.remove()"><span>images/project-2.jpg</span></div>
